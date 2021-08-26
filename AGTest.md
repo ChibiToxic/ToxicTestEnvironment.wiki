@@ -1,4 +1,4 @@
-# Advanced Group
+# Advanced Groups
 
 Advanced group is an up and coming party mod that offers so much more control and features to you and your clan. 
 
