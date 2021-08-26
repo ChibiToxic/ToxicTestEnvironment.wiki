@@ -51,14 +51,10 @@ On the left you have:
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824221330229.png" alt="image-20210824221330229" style="zoom:50%;" />
 
-
-
 1. **Website/Homepage** - This will take you directly to the redemption Website, 
 2. **Redemption Wiki** - This will take you to the wiki which contains useful information about the server.
 3. **Need Support?** - This will take you directly to the Discord support tickets page.
 4. **Donate/Help Us** - This will take you to the Redemption PayPal page. [More Donation info can be found in Discord]
-
-
 
 - **Survivors:** - This will tell you currently how many players on the server.
 - **Gametime:** - Current in game time.
@@ -68,19 +64,11 @@ On the left you have:
 - **Drag Markers** - This checkbox option will allow you to drag your map markers around the map.
 - **X / Y** - Current mouse co-ords.
 
-
-
-
-
 Across the top you will see:
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824221144115.png" alt="image-20210824221144115" style="zoom: 50%;" />
 
-
-
 These are explained further down this page.
-
-
 
 ### Map
 
@@ -89,11 +77,8 @@ Here is a preview of the map.
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824234012797.png" alt="image-20210824234012797" style="zoom:80%;" />
 
 
-
 Inside the map you will find your usual map markers and you will notice that there is a few new additions to the map.
-
 The crosshair is where your mouse cursor is. 
-
 You can now also see your party in the map too! 
 
 ### No build Zones
@@ -104,11 +89,7 @@ For example NWAF:
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824234629374.png" alt="image-20210824234629374" style="zoom:80%;" />
 
-
-
 As you can see the hatches mean you can not place a land claim pole here and it will stop you from building in these zones dotted around the map.
-
-
 
 ### Markers
 
@@ -118,19 +99,13 @@ Group markers are shared with your whole group/clan.
 
 Private markers are for you only. 
 
-
-
 [Insert Picture]
-
-
 
 By pressing `K` you can cycle through which markers are visible in game as part of your HUD.
 
 You will be able to switch between: 
 
 All, Server Markers Disabled & Private markers only
-
-
 
 You will also notice that on the map you you can now see your team mates on the map. 
 
@@ -143,20 +118,14 @@ It will also show you the last position where your teams mates logged off.
 
 You are able to show/hide these markers also.
 
-
-
 ### Pings
 
 You are able to edit and customise your pings (This is explained more in the settings details), however you will be able to set ping icon, size and colour. However with this you will no longer be able to see a name or number. Pings are now also only visible when you are x distance from the marker [Confirm number!]
-
-
 
 Default keys for pings:
 
 -   `T` to ping
 -   `C` to clear ping 
-
-
 
 #### Adding Markers
 
@@ -171,8 +140,6 @@ When adding a marker you can:
 -   Set it to Private or Group
 -   Change the colour and transparency of the marker using the RBG Sliders. 
 
-
-
 #### ATM Map Ping
 
 On the new map and group system you will be able to see where the current dynamic event are taking place.
@@ -181,13 +148,9 @@ Below is an example as you can see, the ATM at VMC hill is being robbed and it t
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825211505104.png" alt="image-20210825211505104" style="zoom:80%;" />
 
-
-
 It will also show you in the map marker list. 
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825211535071.png" alt="image-20210825211535071" style="zoom: 67%;" />
-
-
 
 #### KOTH Map Ping
 
@@ -195,19 +158,13 @@ Just like the ATMs, You will be able to see the location of the KOTH on map, how
 
 This means you will be able to check locations if you miss the in game announcements.
 
-
-
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212304461.png" alt="image-20210825212304461" style="zoom: 67%;" />
 
 #### Care Package Map Ping
 
 Care package will show in the map, again once they have landed.
 
-
-
 [Insert Picture]
-
-
 
 ## Banking
 
@@ -225,21 +182,15 @@ Will let you enter an amount to deposit/withdraw or use the all button.
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212440193.png" alt="image-20210825212440193" style="zoom:80%;" />
 
-
-
 You will get a notification at the top of your screen when withdrawing or depositing money:
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212654664.png" alt="image-20210825212654664" style="zoom:50%;" />
-
-
 
 ### Group Account
 
 The group account UI looks exactly the same.  However you will need to use money to open a group account, it will cost (Money here) to open a clan/group account.
 
 However for each member you add, your maximum limit will increase by 100,000. So 1 member is 100,000, 2 members is 200,000, etc.
-
-
 
 ## Groups
 
@@ -258,11 +209,7 @@ To create your clan/group you will need to first enter the.
 -   Group name: Full group name.
 -   Group Tag Short: Clan tag. 
 
-
-
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213000786.png" alt="image-20210825213000786" style="zoom: 67%;" />
-
-
 
 You **DO NOT** need to add `[ ]` this mod will automatically add that for you. Therefore it is recommended you set your name without any clan tags or your tag will show up twice.
 
@@ -274,41 +221,27 @@ As you can see at the top "Not Applicable"  is my clan name and "1/4" is the cur
 
 To unlock more players you will need to upgrade your clan - This costs in game money. 
 
-
-
 To add more players to your clan you need to search for their name in game and click invite. 
 
 Once the player has accepted their invitation to the group they will automatically be able to see the group, players, etc. 
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213032362.png" alt="image-20210825213032362" style="zoom: 67%;" />
 
-
-
 You will notice that at base group rank you can only invite 4 people - You need to buy upgrades for this, the clan leader can click the `Upgrade` option,
-
-
 
 You can kick members from your clan. 
 
 Promote players through the group ranks and also demote. 
 
-
-
 In later ranks you will unlock the ability to split your clan into different squads. 
 
 Players in Squad Alpha will **NOT** be able to see the pings, etc of players in Squad Bravo. This is intentional due to our 8 squad max size.
 
-
-
 If a leader leaves the clan, the mod should automatically promote someone else to the leader rank, usually the next highest ranked player. You will need to choose carefully who sits at what rank. 
-
-
 
 Each group is limited to 1 base pole, if you wish to move base you need to remove your flag pole first and then move. This is a hard limit and it will not allow you to place another one.
 
 There is also a group marker limit.
-
-
 
 ### Group Levels
 
@@ -324,15 +257,11 @@ This will need changing this is not accurate.
 |     5     | 3,000,000 |       9        |          4           |           25           |
 |     6     | 5,000,000 |       10       |          4           |           30           |
 
-
-
 ### Group Ranks
 
 Groups now have ranks within their groups. this gives control over certain tasks and items. 
 
 These Include permissions like adding people to the group, being able to promote players up to certain ranks, using the group bank,
-
-
 
 -   **??**
 -   **Trial** - Can not view or withdraw money from the group bank.
@@ -348,13 +277,9 @@ In the settings you can change the position, colour, size and transparency of th
 
 **![image-20210825213218811](C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213218811.png)**
 
-
-
 You will also be able to see your current squad members and pings on the compass UI 
 
 **Compass Pictures needed.**
-
-
 
 ## Settings
 
@@ -366,20 +291,14 @@ This section will give you a brief overview of the default settings, and explain
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825222928675.png" alt="image-20210825222928675" style="zoom:67%;" />
 
-
-
 -   Player List Style: - This controls the size of your player list. 
 -   GPS Size - Controls the size of the GPS (It is recommended you turn this off in settings or with `b`)
 -   GPS Zoom - Sets how zoomed in or out the GPS is. 
 -   Player Marker Position - Sets where your group team markers are shown. 
 
-
-
 #### Layout Positions
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825223353474.png" alt="image-20210825223353474" style="zoom:67%;" />
-
-
 
 Within this part of the settings, you can move the position of the player list, minimap (GPS) an chat. 
 
@@ -387,37 +306,25 @@ You can do this by moving the bars on the right and bottom of the preview.
 
 Invert will move it to the opposite side.
 
-
-
 #### Colour Settings
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825223916694.png" alt="image-20210825223916694" style="zoom:67%;" />
-
-
 
 -   Each section in the available list, you are able to customise the colours and transparency. 
 -   Ping 3D marker will show for each of your pings. 
 -   Playerlist entry full health, zero health and boarder are all related to the Player squad list.
 
-
-
 The colour picker is all slides just click and drag where you want the colours and transparency.
-
-
 
 #### Misc
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825224359054.png" alt="image-20210825224359054" style="zoom:67%;" />
-
-
 
 -   Streamer mode - Disables map markers and other information on the map marker list. 
 -   Show No Build Zones - Shows or hides the hatched markers on the map. 
 -   Ping Marker Icon - Changes your own ping marker.
 -   Ping Icon Size - Changes the size of the icon.
 -   Chat Text Size - Changes the sizes of chat. 
-
-
 
 ### Default Key bindings
 
