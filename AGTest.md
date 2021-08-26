@@ -145,7 +145,7 @@ Below is an example as you can see, the ATM at VMC hill is being robbed and it t
 
 It will also show you in the map marker list. 
 
-<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMRobberyMarkersList.png" alt="image-ATM Robbery Marker List" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMRobberyMarkersLists.png" alt="ATM Robbery Marker List" style="zoom: 67%;" />
 
 #### KOTH Map Ping
 
