@@ -4,11 +4,7 @@ Advanced group is an up and coming party mod that offers so much more control an
 
 This page will aim to help explain these features.
 
-
-
 With this mod comes the ability to see party members, and map markers on the compass, group banking, active event markers, split your squad into groups, in group rankings and UI customisation.
-
-
 
 Also you can press `b` to be able to toggle the GPS  (however it is strongly recommended you turn this off as it has a huge performance hit)
 
@@ -40,7 +36,6 @@ Also you can press `b` to be able to toggle the GPS  (however it is strongly rec
       - [Misc](#misc)
     + [Default Key bindings](#default-key-bindings)
 
-
 ## Main Map
 
 ### Info Tab 
@@ -51,18 +46,18 @@ On the left you have:
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824221330229.png" alt="image-20210824221330229" style="zoom:50%;" />
 
-1. **Website/Homepage** - This will take you directly to the redemption Website, 
-2. **Redemption Wiki** - This will take you to the wiki which contains useful information about the server.
-3. **Need Support?** - This will take you directly to the Discord support tickets page.
-4. **Donate/Help Us** - This will take you to the Redemption PayPal page. [More Donation info can be found in Discord]
+1. `Website/Homepage` - This will take you directly to the redemption Website, 
+2. `Redemption Wiki` - This will take you to the wiki which contains useful information about the server.
+3. `Need Support?`- This will take you directly to the Discord support tickets page.
+4. `Donate/Help Us`- This will take you to the Redemption PayPal page. [More Donation info can be found in Discord]
 
-- **Survivors:** - This will tell you currently how many players on the server.
-- **Gametime:** - Current in game time.
-- **ServerTime:** - Servers local time [This will be useful for events and restarts]
-- **Coordinates:** - Your current in game position.
-  - **Copy Player Coordinates** - Will copy them directly to clipboard making it easy for you.
-- **Drag Markers** - This checkbox option will allow you to drag your map markers around the map.
-- **X / Y** - Current mouse co-ords.
+- `Survivors:` - This will tell you currently how many players on the server.
+- `Gametime:` - Current in game time.
+- `ServerTime:` - Servers local time [This will be useful for events and restarts]
+- `Coordinates:` - Your current in game position.
+  - `Copy Player Coordinates` - Will copy them directly to clipboard making it easy for you.
+- `Drag Markers` - This checkbox option will allow you to drag your map markers around the map.
+- `X / Y` - Current mouse co-ords.
 
 Across the top you will see:
 
@@ -75,7 +70,6 @@ These are explained further down this page.
 Here is a preview of the map. 
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824234012797.png" alt="image-20210824234012797" style="zoom:80%;" />
-
 
 Inside the map you will find your usual map markers and you will notice that there is a few new additions to the map.
 The crosshair is where your mouse cursor is. 
@@ -111,8 +105,8 @@ You will also notice that on the map you you can now see your team mates on the 
 
 It will also show you the last position where your teams mates logged off. 
 
--   Green is online
--   Red is offline
+-   `Green` is online
+-   `Red` is offline
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825205924285.png" alt="image-20210825205924285" style="zoom:50%;" />
 
@@ -206,8 +200,8 @@ You will also unlock an additional text chat channel in game. by pressing `,` yo
 
 To create your clan/group you will need to first enter the.
 
--   Group name: Full group name.
--   Group Tag Short: Clan tag. 
+-   `Group name:` Full group name.
+-   `Group Tag Short:` Clan tag. 
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213000786.png" alt="image-20210825213000786" style="zoom: 67%;" />
 
@@ -263,11 +257,11 @@ Groups now have ranks within their groups. this gives control over certain tasks
 
 These Include permissions like adding people to the group, being able to promote players up to certain ranks, using the group bank,
 
--   **??**
--   **Trial** - Can not view or withdraw money from the group bank.
--   **Member**
--   **Admin**
--   **Owner**
+-   `??`
+-   `Trial` - Can not view or withdraw money from the group bank.
+-   `Member`
+-   `Admin`
+-   `Owner`
 
 ### Party UI
 
@@ -291,10 +285,10 @@ This section will give you a brief overview of the default settings, and explain
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825222928675.png" alt="image-20210825222928675" style="zoom:67%;" />
 
--   Player List Style: - This controls the size of your player list. 
--   GPS Size - Controls the size of the GPS (It is recommended you turn this off in settings or with `b`)
--   GPS Zoom - Sets how zoomed in or out the GPS is. 
--   Player Marker Position - Sets where your group team markers are shown. 
+-   `Player List Style:` - This controls the size of your player list. 
+-   `GPS Size` - Controls the size of the GPS (It is recommended you turn this off in settings or with `b`)
+-   `GPS Zoom` - Sets how zoomed in or out the GPS is. 
+-   `Player Marker Position` - Sets where your group team markers are shown. 
 
 #### Layout Positions
 
@@ -320,11 +314,11 @@ The colour picker is all slides just click and drag where you want the colours a
 
 <img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825224359054.png" alt="image-20210825224359054" style="zoom:67%;" />
 
--   Streamer mode - Disables map markers and other information on the map marker list. 
--   Show No Build Zones - Shows or hides the hatched markers on the map. 
--   Ping Marker Icon - Changes your own ping marker.
--   Ping Icon Size - Changes the size of the icon.
--   Chat Text Size - Changes the sizes of chat. 
+-   `Streamer mode` - Disables map markers and other information on the map marker list. 
+-   `Show No Build Zones` - Shows or hides the hatched markers on the map. 
+-   `Ping Marker Icon` - Changes your own ping marker.
+-   `Ping Icon Size` - Changes the size of the icon.
+-   `Chat Text Size` - Changes the sizes of chat. 
 
 ### Default Key bindings
 
