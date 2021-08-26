@@ -12,7 +12,34 @@ With this mod comes the ability to see party members, and map markers on the com
 
 Also you can press `b` to be able to toggle the GPS  (however it is strongly recommended you turn this off as it has a huge performance hit)
 
-[TOC]
+- [Advanced Group](#advanced-group)
+  * [Main Map](#main-map)
+    + [Info Tab](#info-tab)
+    + [Map](#map)
+    + [No build Zones](#no-build-zones)
+    + [Markers](#markers)
+    + [Pings](#pings)
+      - [Adding Markers](#adding-markers)
+      - [ATM Map Ping](#atm-map-ping)
+      - [KOTH Map Ping](#koth-map-ping)
+      - [Care Package Map Ping](#care-package-map-ping)
+  * [Banking](#banking)
+    + [Personal Account](#personal-account)
+    + [Group Account](#group-account)
+  * [Groups](#groups)
+    + [Creating Groups](#creating-groups)
+    + [Group Overview](#group-overview)
+    + [Group Levels](#group-levels)
+    + [Group Ranks](#group-ranks)
+    + [Party UI](#party-ui)
+  * [Settings](#settings)
+    + [Advanced Group Settings](#advanced-group-settings)
+      - [Layout styles](#layout-styles)
+      - [Layout Positions](#layout-positions)
+      - [Colour Settings](#colour-settings)
+      - [Misc](#misc)
+    + [Default Key bindings](#default-key-bindings)
+
 
 ## Main Map
 
