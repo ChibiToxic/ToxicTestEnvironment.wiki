@@ -44,7 +44,8 @@ The info tab is the main tab in the new party mod, although the map is visible o
 
 On the left you have:
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824221330229.png" alt="image-20210824221330229" style="zoom:50%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/InfoLeftBar.png" alt="InfoLeftBar" style=zoom50%/>
+
 
 1. `Website/Homepage` - This will take you directly to the redemption Website, 
 2. `Redemption Wiki` - This will take you to the wiki which contains useful information about the server.
@@ -61,7 +62,7 @@ On the left you have:
 
 Across the top you will see:
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824221144115.png" alt="image-20210824221144115" style="zoom: 50%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/InfoTopBar.png" alt="Info Top Bar" style="zoom: 50%;" />
 
 These are explained further down this page.
 
@@ -69,7 +70,7 @@ These are explained further down this page.
 
 Here is a preview of the map. 
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824234012797.png" alt="image-20210824234012797" style="zoom:80%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/Map.png" alt="Map" style="zoom:80%;" />
 
 Inside the map you will find your usual map markers and you will notice that there is a few new additions to the map.
 The crosshair is where your mouse cursor is. 
@@ -81,7 +82,7 @@ With in the settings (explained below) You will have the option to show No build
 
 For example NWAF:
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210824234629374.png" alt="image-20210824234629374" style="zoom:80%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/NoBuildZone.png" alt="No Build Zone" style="zoom:80%;" />
 
 As you can see the hatches mean you can not place a land claim pole here and it will stop you from building in these zones dotted around the map.
 
@@ -108,7 +109,7 @@ It will also show you the last position where your teams mates logged off.
 -   `Green` is online
 -   `Red` is offline
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825205924285.png" alt="image-20210825205924285" style="zoom:50%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/OfflineTeammates.png" alt="image-Offline Teammates" style="zoom:50%;" />
 
 You are able to show/hide these markers also.
 
@@ -125,7 +126,7 @@ Default keys for pings:
 
 To add a map marker, simply double click on the map (you can drag this later if you have drag markers enabled)
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825205227116.png" alt="image-20210825205227116" style="zoom:50%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/CreateGroup.png" alt="Create Group" style="zoom:50%;" />
 
 When adding a marker you can:
 
@@ -140,11 +141,11 @@ On the new map and group system you will be able to see where the current dynami
 
 Below is an example as you can see, the ATM at VMC hill is being robbed and it tells you who by.
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825211505104.png" alt="image-20210825211505104" style="zoom:80%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMRobberyMap.png" alt="ATM Robbery Map" style="zoom:80%;" />
 
 It will also show you in the map marker list. 
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825211535071.png" alt="image-20210825211535071" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMRobberyMarkersList.png" alt="image-ATM Robbery Marker List" style="zoom: 67%;" />
 
 #### KOTH Map Ping
 
@@ -152,7 +153,7 @@ Just like the ATMs, You will be able to see the location of the KOTH on map, how
 
 This means you will be able to check locations if you miss the in game announcements.
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212304461.png" alt="image-20210825212304461" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/KOTHMap.png" alt="KOTH Map" style="zoom: 67%;" />
 
 #### Care Package Map Ping
 
@@ -174,11 +175,11 @@ It will show you how much you have in your bank, how much is in your inventory.
 
 Will let you enter an amount to deposit/withdraw or use the all button.
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212440193.png" alt="image-20210825212440193" style="zoom:80%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/PersonalATM.png" alt="Personal Account" style="zoom:80%;" />
 
 You will get a notification at the top of your screen when withdrawing or depositing money:
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825212654664.png" alt="image-20210825212654664" style="zoom:50%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMNotifications.png" alt="ATM Notification" style="zoom:50%;" />
 
 ### Group Account
 
@@ -203,7 +204,7 @@ To create your clan/group you will need to first enter the.
 -   `Group name:` Full group name.
 -   `Group Tag Short:` Clan tag. 
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213000786.png" alt="image-20210825213000786" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/CreateGroup.png" alt="Create Group" style="zoom: 67%;" />
 
 You **DO NOT** need to add `[ ]` this mod will automatically add that for you. Therefore it is recommended you set your name without any clan tags or your tag will show up twice.
 
@@ -219,7 +220,7 @@ To add more players to your clan you need to search for their name in game and c
 
 Once the player has accepted their invitation to the group they will automatically be able to see the group, players, etc. 
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213032362.png" alt="image-20210825213032362" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/GroupOveryview.png" alt="Group Overview" style="zoom: 67%;" />
 
 You will notice that at base group rank you can only invite 4 people - You need to buy upgrades for this, the clan leader can click the `Upgrade` option,
 
@@ -269,7 +270,7 @@ In the top right corner (by default) you will have your current squad list. This
 
 In the settings you can change the position, colour, size and transparency of this. 
 
-**![image-20210825213218811](C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213218811.png)**
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/GroupPlayerListUI.png" alt="Group Player List UI" style="zoom:80%;" />
 
 You will also be able to see your current squad members and pings on the compass UI 
 
@@ -283,7 +284,7 @@ This section will give you a brief overview of the default settings, and explain
 
 #### Layout styles
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825222928675.png" alt="image-20210825222928675" style="zoom:67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/LayoutStyles.png" alt="Layout Styles" style="zoom:67%;" />
 
 -   `Player List Style:` - This controls the size of your player list. 
 -   `GPS Size` - Controls the size of the GPS (It is recommended you turn this off in settings or with `b`)
@@ -292,7 +293,7 @@ This section will give you a brief overview of the default settings, and explain
 
 #### Layout Positions
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825223353474.png" alt="image-20210825223353474" style="zoom:67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/LayoutPositions.png" alt="Layout Positions" style="zoom:67%;" />
 
 Within this part of the settings, you can move the position of the player list, minimap (GPS) an chat. 
 
@@ -302,7 +303,7 @@ Invert will move it to the opposite side.
 
 #### Colour Settings
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825223916694.png" alt="image-20210825223916694" style="zoom:67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ColourSettings.png" alt="Colour Settings" style="zoom:67%;" />
 
 -   Each section in the available list, you are able to customise the colours and transparency. 
 -   Ping 3D marker will show for each of your pings. 
@@ -312,7 +313,7 @@ The colour picker is all slides just click and drag where you want the colours a
 
 #### Misc
 
-<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825224359054.png" alt="image-20210825224359054" style="zoom:67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/SettingsMisc.png" alt="Settings Misc" style="zoom:67%;" />
 
 -   `Streamer mode` - Disables map markers and other information on the map marker list. 
 -   `Show No Build Zones` - Shows or hides the hatched markers on the map. 
@@ -321,6 +322,5 @@ The colour picker is all slides just click and drag where you want the colours a
 -   `Chat Text Size` - Changes the sizes of chat. 
 
 ### Default Key bindings
-
-**<img src="C:\Users\Darren\AppData\Roaming\Typora\typora-user-images\image-20210825213822427.png" alt="image-20210825213822427" style="zoom: 67%;" />**
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/Keybindings.png" alt="Default Keybindings" style="zoom:67%;" />
 
