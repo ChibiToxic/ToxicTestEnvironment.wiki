@@ -89,21 +89,16 @@ As you can see the hatches mean you can not place a land claim pole here and it 
 ### Markers
 
 With this group mod, you are able to set and customise many different markers. 
-
 Group markers are shared with your whole group/clan. 
-
 Private markers are for you only. 
 
-[Insert Picture]
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/CreateMarker.png" alt="Markers" style="zoom: 67%;" />
 
 By pressing `K` you can cycle through which markers are visible in game as part of your HUD.
-
 You will be able to switch between: 
 
 All, Server Markers Disabled & Private markers only
-
 You will also notice that on the map you you can now see your team mates on the map. 
-
 It will also show you the last position where your teams mates logged off. 
 
 -   `Green` is online
@@ -138,7 +133,6 @@ When adding a marker you can:
 #### ATM Map Ping
 
 On the new map and group system you will be able to see where the current dynamic event are taking place.
-
 Below is an example as you can see, the ATM at VMC hill is being robbed and it tells you who by.
 
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/ATMRobberyMap.png" alt="ATM Robbery Map" style="zoom:80%;" />
@@ -155,11 +149,15 @@ This means you will be able to check locations if you miss the in game announcem
 
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/KOTHMap.png" alt="KOTH Map" style="zoom: 67%;" />
 
+KOTH Radius will also show once it's spawned.
+
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/KothRadius.png" alt="KOTH Map" style="zoom: 67%;" />
+
 #### Care Package Map Ping
 
 Care package will show in the map, again once they have landed.
 
-[Insert Picture]
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/CarePackageMarker.PNG" alt="Care Package Map" style="zoom: 67%;" />
 
 ## Banking
 
@@ -168,11 +166,8 @@ With this party mode comes some more banking controls, for both yourself and you
 ### Personal Account
 
 As you can see from this there is two tabs
-
 The personal account will allow you to have upto 500k (Picture is just for reference) 
-
 It will show you how much you have in your bank, how much is in your inventory.
-
 Will let you enter an amount to deposit/withdraw or use the all button.
 
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/PersonalATM.png" alt="Personal Account" style="zoom:80%;" />
@@ -211,25 +206,20 @@ You **DO NOT** need to add `[ ]` this mod will automatically add that for you. T
 ### Group Overview
 
 Once you have created your group you will see a screen like this. 
-
 As you can see at the top "Not Applicable"  is my clan name and "1/4" is the current and max players allowed in the clan. 
 
 To unlock more players you will need to upgrade your clan - This costs in game money. 
-
 To add more players to your clan you need to search for their name in game and click invite. 
-
 Once the player has accepted their invitation to the group they will automatically be able to see the group, players, etc. 
 
-<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/GroupOveryview.png" alt="Group Overview" style="zoom: 67%;" />
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/GroupOverview.png" alt="Group Overview" style="zoom: 67%;" />
 
 You will notice that at base group rank you can only invite 4 people - You need to buy upgrades for this, the clan leader can click the `Upgrade` option,
 
 You can kick members from your clan. 
-
 Promote players through the group ranks and also demote. 
 
 In later ranks you will unlock the ability to split your clan into different squads. 
-
 Players in Squad Alpha will **NOT** be able to see the pings, etc of players in Squad Bravo. This is intentional due to our 8 squad max size.
 
 If a leader leaves the clan, the mod should automatically promote someone else to the leader rank, usually the next highest ranked player. You will need to choose carefully who sits at what rank. 
@@ -255,26 +245,29 @@ This will need changing this is not accurate.
 ### Group Ranks
 
 Groups now have ranks within their groups. this gives control over certain tasks and items. 
+Only Admin and up can level up the clan. 
 
 These Include permissions like adding people to the group, being able to promote players up to certain ranks, using the group bank,
 
--   `??`
--   `Trial` - Can not view or withdraw money from the group bank.
--   `Member`
--   `Admin`
--   `Owner`
+-   `Temp` - Can not view or withdraw money from the group bank. Also can not add or view group markers
+-   `Trial` - Can not view or withdraw money from the group bank. Also can not add or view group markers
+-   `Member` - Can access the group bank and also add and view group markers
+-   `Admin` - Same as member but can also add members to group and promote people upto Member. Can also demote and remove players. 
+-   `Owner` - Can delete the group, remove and promote all members
 
 ### Party UI
 
 In the top right corner (by default) you will have your current squad list. This bar shows current and max health.
-
 In the settings you can change the position, colour, size and transparency of this. 
 
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/GroupPlayerListUI.png" alt="Group Player List UI" style="zoom:80%;" />
 
 You will also be able to see your current squad members and pings on the compass UI 
 
-**Compass Pictures needed.**
+-   `White` - Player Positions
+-   `Green` - Player Quick Pings
+
+<img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/CompassMarkers.PNG" alt="Compass Markers" style="zoom:80%;" />
 
 ## Settings
 
@@ -296,7 +289,6 @@ This section will give you a brief overview of the default settings, and explain
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/LayoutPositions.png" alt="Layout Positions" style="zoom:67%;" />
 
 Within this part of the settings, you can move the position of the player list, minimap (GPS) an chat. 
-
 You can do this by moving the bars on the right and bottom of the preview. 
 
 Invert will move it to the opposite side.
