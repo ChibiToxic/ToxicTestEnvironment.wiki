@@ -230,10 +230,6 @@ There is also a group marker limit.
 
 ### Group Levels
 
-This will need changing this is not accurate.
-
-This will need changing this is not accurate.
-
 | **Level** |  **Cost** | **Clan Size** | **Sub Group Size** | **Number of Squads** | **Group Marker Limit** |
 | :-------: | --------: | :-----------: | :----------------: | :------------------: | :--------------------: |
 |     0     |         0 |       4       |         4          |          1           |           10           |
@@ -317,4 +313,3 @@ The colour picker is all slides just click and drag where you want the colours a
 
 ### Default Key bindings
 <img src="https://github.com/ChibiToxic/ToxicTestEnvironment/blob/main/Wiki/Keybindings.png" alt="Default Keybindings" style="zoom:67%;" />
-
