@@ -188,7 +188,7 @@ This mod allows greater control over your clans/groups.
 
 By pressing `U` you are able to bring up the group tab. From here you will be able to create a group, invite players to your group, promote / demote players through the ranks and split your team into squads. 
 
-The max squad size is capped at 8 members however max clan size is 20. 
+The max squad size is capped at 10 members however max clan size is 20. 
 
 You will also unlock an additional text chat channel in game. by pressing `,` you can now switch channels between Global, Direct and Group chats.
 
@@ -220,7 +220,7 @@ You can kick members from your clan.
 Promote players through the group ranks and also demote. 
 
 In later ranks you will unlock the ability to split your clan into different squads. 
-Players in Squad Alpha will **NOT** be able to see the pings, etc of players in Squad Bravo. This is intentional due to our 8 squad max size.
+Players in Squad Alpha will **NOT** be able to see the pings, etc of players in Squad Bravo. This is intentional due to our 10 squad max size.
 
 If a leader leaves the clan, the mod should automatically promote someone else to the leader rank, usually the next highest ranked player. You will need to choose carefully who sits at what rank. 
 
